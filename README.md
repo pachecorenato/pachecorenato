@@ -1,4 +1,17 @@
-## Hi there 👋
+### Olá! 👋 Sou o Renato Pacheco
+
+Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e um grande entusiasta de tecnologia, lógica de programação e resolução de problemas. Atualmente, estou direcionando meus estudos para o ecossistema **Python**, explorando como a automação, a análise de dados e a Inteligência Artificial podem ser integradas para criar ferramentas úteis e eficientes.
+
+🚀 **O que estou construindo:**
+- Construindo uma base acadêmica sólida em algoritmos, arquitetura de computadores e bancos de dados.
+- Desenvolvendo projetos práticos que envolvem coleta de dados web, análise estatística e automação de processos.
+- Me preparando ativamente para ingressar no mercado de trabalho em oportunidades de estágio na área de desenvolvimento e dados.
+
+💻 **Minhas principais ferramentas:**
+- Python | Lógica de Programação | Git & GitHub
+
+📫 **Como entrar em contato:**
+- E-mail: pachecorenato1987@gmail.com
 
 <!--
 **pachecorenato/pachecorenato** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
